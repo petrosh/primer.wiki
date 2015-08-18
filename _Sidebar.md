@@ -1,7 +1,11 @@
-### - MAIN
+### MAIN
+
+***
 
 **[[Home|home]]**
 
-### - SUB
+### SUB
+
+***
 
 **[[Map symbols|map-symbols]]**
